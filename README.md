@@ -1,3 +1,1 @@
-# Multi-page professional portfolio
-Extract this ZIP. Open index.html to browse all pages locally. For GitHub Pages, upload all extracted files and the assets folder to your existing repository root, replacing index.html. Commit and allow GitHub Pages to rebuild. The new pages and shared stylesheet must be uploaded together.
-The professional work page differentiates model development, applied prototypes, and research planning. No agency-internal data, credentials or invented results are provided. Confirm public-release suitability with H-GAC before publishing professional details. The resume includes public professional profile URLs instead of personal address, phone or email.
+
