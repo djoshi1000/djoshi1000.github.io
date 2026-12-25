@@ -1,0 +1,103 @@
+/* Edit these design tokens to change the whole portfolio. See STYLE_GUIDE.md. */
+:root {
+
+  /* Fonts */
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-nav: var(--font-body);
+  --font-resume: Georgia, "Times New Roman", serif;
+
+  /* Typography */
+  --size-body: 16px;
+  --line-body: 1.7;
+  --size-hero-title: clamp(3rem, 5.4vw, 5rem);
+  --size-page-title: clamp(2.6rem, 5vw, 4rem);
+  --size-section-title: clamp(2rem, 4vw, 3rem);
+  --size-heading-small: 1.4rem;
+  --size-project-title: 2rem;
+  --size-work-title: 1.85rem;
+  --size-home-title: 1.6rem;
+  --size-carousel-title: 2.2rem;
+  --size-subtitle: 1.12rem;
+  --size-intro: 1.08rem;
+  --size-lead: 1.05rem;
+  --size-nav: 0.9rem;
+  --size-nav-mobile: 0.85rem;
+  --size-label: 0.85rem;
+  --size-body-small: 0.94rem;
+  --size-caption: 0.8rem;
+  --size-eyebrow: 0.72rem;
+  --size-tag: 0.78rem;
+  --size-button-small: 0.9rem;
+  --size-metric: 1.45rem;
+  --size-metric-large: 1.8rem;
+  --size-metric-mobile: 1.35rem;
+  --size-metric-label: 0.75rem;
+  --size-metric-label-large: 0.86rem;
+  --size-pipe: 0.76rem;
+  --size-footer: 0.82rem;
+  --size-timeline-title: 1.15rem;
+  --size-home-body: 0.95rem;
+  --size-contact-title: 1.9rem;
+  --size-arrow: 1.25rem;
+  --size-icon: 1.5rem;
+  --size-resume: 14px;
+  --size-resume-name: 27px;
+  --size-resume-contact: 12px;
+  --size-resume-heading: 13px;
+  --size-resume-print: 10pt;
+  --weight-heading: 400;
+  --weight-nav: 600;
+  --weight-label: 750;
+  --weight-strong: 650;
+
+  /* Colors */
+  --navy: #15374a;
+  --blue: #175b80;
+  --teal: #216f70;
+  --ink: #203342;
+  --muted: #526473;
+  --line: #dbe3e6;
+  --paper: #ffffff;
+  --cream: #f5f6f3;
+  --focus: #b87714;
+  --hero-eyebrow: #b5e2df;
+  --hero-subtitle: #c2dfe9;
+  --on-dark-muted: #e0ebef;
+  --hero-overlay: #15374a99;
+  --button-line: #aec8d4;
+  --button-hover: #dbeef0;
+  --accent-line: #92b7bb;
+  --soft-accent: #e9eff0;
+  --control-line: #a3b4bd;
+  --tag-ink: #28515f;
+  --metric-bg: #eff5f5;
+  --play-bg: #15374ae8;
+  --footer-bg: #102a3a;
+  --footer-ink: #c3d5df;
+  --backdrop: #000000cc;
+  --pipeline-bg: #edf3f3;
+  --pipeline-line: #78a7a8;
+  --pipeline-ink: #234653;
+  --pipeline-arrow: #76979a;
+  --metric-line: #d4e1e5;
+  --metric-strip-bg: #f4f8f8;
+  --filter-line: #a6bdc5;
+  --resume-bg: #edf1f3;
+  --shadow: #15374a10;
+  --resume-ink: #111111;
+  --resume-muted: #333333;
+  --resume-rule: #222222;
+  --on-dark: #ffffff;
+  --heading-ink: #15374a;
+  --nav-ink: #203342;
+  --card-bg: #ffffff;
+  --link-hover: #216f70;
+
+  /* Layout */
+  --content-width: 1180px;
+  --content-padding: 32px;
+  --section-spacing: 64px;
+  --card-radius: 8px;
+  --card-padding: 25px;
+}
