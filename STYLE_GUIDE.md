@@ -36,3 +36,26 @@ Back up your repository first or make a new branch. Upload the contents of the Z
 ## Procurement project
 
 The detailed case study is procurement.html, linked from Home and Professional Work. It contains your actual Power BI screenshot, a separate interactive public-data example and source notes. The screenshot is not a live embed. If your organization authorizes public publishing, you may later add the approved public embed URL; do not paste a private report link or publish organization-controlled data without authorization. The case study reflects the curated training dataset, not a claim of automated PDF/LLM extraction or verified invoices.
+
+## Editorial redesign (December 2026)
+
+The default theme uses cream and forest green with copper accents. Playfair Display is used for the hero and editorial headings, DM Sans for the body, navigation and project titles, and DM Mono for labels, metadata and photo captions. The bundled fonts work offline.
+
+New editable variables:
+- `--font-subtitle`, `--font-card`, `--font-label` select independent typefaces.
+- `--hero-title-ink`, `--hero-body-ink`, `--hero-eyebrow`, `--hero-subtitle`, `--hero-bg`, `--hero-photo-bg` control the homepage.
+- `--heading-ink`, `--heading-small-ink`, `--subtitle-ink`, `--label-ink` control separate heading, subtitle and label colors.
+- `--size-hero-title`, `--size-page-title`, `--size-section-title`, `--size-project-title`, `--size-home-title`, `--size-subtitle`, `--size-body`, `--size-caption` independently control sizes. Use responsive clamp() values where appropriate.
+
+### Photo locations
+All photos in assets/photos are publication copies. The originals are unchanged.
+- portrait.webp: homepage (Peter Morenus / UConn Photo)
+- graduation.webp: About
+- dashcam-field.webp: Home, Research and Media
+- forest-survey.webp: Home and Research
+- forest-drone.webp and drone-checklist.webp: Research / fieldwork
+- research-poster.webp and conference-poster.webp: Media and Publications
+- vegetation-talk.webp: Media
+- regional-talk.webp: Home, Projects and Media
+
+Change the src and matching href in the relevant HTML file to replace a photo; keep concise and accurate alt text. Images open at larger size through the existing lightbox on research, about, projects, media and publications. The layout uses CSS object-fit to crop some preview thumbnails; no generative edits are applied.

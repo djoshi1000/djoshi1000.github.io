@@ -9,7 +9,7 @@ window.addEventListener("message", event=>{
   const values=event.data.values;
   if(!values||typeof values!=="object")return;
   for(const [key,value] of Object.entries(values)){
-    if(/^(font|size|line|weight|content|section|card|nav|heading|hero|on-dark|paper|cream|ink|muted|blue|navy|teal|focus|accent|button|control|soft|metric|tag|play|footer|backdrop|pipeline|filter|resume|shadow|link)[a-z0-9-]*$/.test(key)&&typeof value==="string"&&value.length<250&&!/[;{}]/.test(value)){
+    if(/^(font|size|line|weight|label|subtitle|content|section|card|nav|heading|hero|on-dark|paper|cream|ink|muted|blue|navy|teal|focus|accent|button|control|soft|metric|tag|play|footer|backdrop|pipeline|filter|resume|shadow|link)[a-z0-9-]*$/.test(key)&&typeof value==="string"&&value.length<250&&!/[;{}]/.test(value)){
       document.documentElement.style.setProperty("--"+key,value);
     }
   }

@@ -7,13 +7,13 @@
  function build(){
   root.replaceChildren();
   for(const [group,tokens] of Object.entries(groups)){
-   const details=document.createElement('details');details.open=group==='Fonts'||group==='Typography';
+   const details=document.createElement('details');details.open=group==='Fonts'||group==='Typography'||group==='Colors';
    const summary=document.createElement('summary');summary.textContent=group;details.append(summary);
    for(const token of tokens){
     const label=document.createElement('label');label.className='control';
     const caption=document.createElement('span');caption.textContent=token.label;
     const row=document.createElement('div');row.className='colorrow';
-    const input=document.createElement('input');input.type='text';input.value=values[token.name];input.setAttribute('aria-label',token.label);
+    const input=document.createElement('input');input.type='text';input.value=values[token.name];input.setAttribute('aria-label',token.label);if(group==='Fonts')input.setAttribute('list','font-options');
     let swatch;
     if(group==='Colors'){
       swatch=document.createElement('input');swatch.type='color';swatch.setAttribute('aria-label',token.label+' color picker');
